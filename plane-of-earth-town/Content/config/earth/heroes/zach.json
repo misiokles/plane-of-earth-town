@@ -1,29 +1,24 @@
 {
-	"zach" :
-	{
+	"zach" : {
 		"class" : "runner",
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Zach",
 			"biography" : "His past is unknown to all.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Bonus of War Bears",
 				"tooltip" : "",
 				"name" : "War Bears"
 			}
 		},
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "earth/heroes/zach/spec-small.png",
 			"specialtyLarge" : "earth/heroes/zach/spec-large.png",
 			"large" : "earth/heroes/zach/portrait-large.png",
 			"small" : "earth/heroes/zach/portrait-small.png"
 		},
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "eleprechaun",
 				"max" : 30,
@@ -41,8 +36,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "diplomacy"
@@ -52,7 +46,7 @@
 				"skill" : "resistance"
 			}
 		],
-		
+
 		"specialty" : {
 			"creature" : "warbear"
 		}

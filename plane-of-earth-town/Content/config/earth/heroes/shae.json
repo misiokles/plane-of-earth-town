@@ -1,36 +1,29 @@
 {
-	"shae" :
-	{
+	"shae" : {
 		"class" : "shaper",
 		"female" : true,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Shae",
 			"biography" : "Shae was a female druid with many achievements,but war was never one of them. She often felt slighted, so she decided to do something about it and make a big splash. However, she was framed by other members of her tribe and ended up being sent to prison. The young druid escaped via her magic, and got as far away from Avlee as possible.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Bonus of Centaur Barbarians",
 				"tooltip" : "",
 				"name" : "Centaur Barbarians"
 			}
 		},
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "earth/heroes/shae/spec-small.png",
 			"specialtyLarge" : "earth/heroes/shae/spec-large.png",
 			"large" : "earth/heroes/shae/portrait-large.png",
 			"small" : "earth/heroes/shae/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"dispel"
 		],
 
-
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "eleprechaun",
 				"max" : 30,
@@ -48,14 +41,13 @@
 			}
 		],
 
-		"skills" : 
-		[
+		"skills" : [
 			{
 				"level" : "advanced",
 				"skill" : "wisdom"
 			}
 		],
-		
+
 		"specialty" : {
 			"creature" : "centaurbarbarian"
 		}

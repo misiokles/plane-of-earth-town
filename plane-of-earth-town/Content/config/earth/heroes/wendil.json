@@ -1,34 +1,28 @@
 {
-	"wendil" : 
-	{
+	"wendil" : {
 		"class" : "shaper",
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Wendil",
 			"biography" : "His past is a mystery to all.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Bonus of Mysticism",
 				"tooltip" : "",
 				"name" : "Mysticism"
 			}
 		},
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "earth/heroes/wendil/spec-small.png",
 			"specialtyLarge" : "earth/heroes/wendil/spec-large.png",
 			"large" : "earth/heroes/wendil/portrait-large.png",
 			"small" : "earth/heroes/wendil/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"visions"
 		],
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "eleprechaun",
 				"max" : 30,
@@ -46,8 +40,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -57,7 +50,7 @@
 				"skill" : "mysticism"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"mysticism" : {
@@ -71,5 +64,3 @@
 		}
 	}
 }
-
-

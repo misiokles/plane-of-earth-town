@@ -1,29 +1,24 @@
 {
-	"muggins" :
-	{
+	"muggins" : {
 		"class" : "runner",
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Muggins",
 			"biography" : "Muggins decided to help the Leprechauns escape from Avlee because he could not tolerate the unfair treatment of his people any longer. He found Leprechauns were treated as slaves, so he helped them to find a new life. Nowadays, he can be found in his mushroom patch within his new forest, settled in with his companions. It is said that he always has good luck for no apparent reason.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Bonus of Leprechauns.",
 				"tooltip" : "",
 				"name" : "Leprechauns"
 			}
 		},
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "earth/heroes/muggins/spec-small.png",
 			"specialtyLarge" : "earth/heroes/muggins/spec-large.png",
 			"large" : "earth/heroes/muggins/portrait-large.png",
 			"small" : "earth/heroes/muggins/portrait-small.png"
 		},
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "eleprechaun",
 				"max" : 25,
@@ -41,8 +36,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "archery"
@@ -52,7 +46,7 @@
 				"skill" : "luck"
 			}
 		],
-		
+
 		"specialty" : {
 			"creature" : "eleprechaun"
 		}

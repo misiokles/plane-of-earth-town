@@ -1,34 +1,28 @@
 {
-	"linda" :
-	{
+	"linda" : {
 		"class" : "shaper",
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Linda",
 			"biography" : "Her past is a mystery to all",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Intelligence bonus",
 				"tooltip" : "",
 				"name" : "Intelligence"
 			}
 		},
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "earth/heroes/linda/spec-small.png",
 			"specialtyLarge" : "earth/heroes/linda/spec-large.png",
 			"large" : "earth/heroes/linda/portrait-large.png",
 			"small" : "earth/heroes/linda/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"disguise"
 		],
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "eleprechaun",
 				"max" : 30,
@@ -46,8 +40,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -57,7 +50,7 @@
 				"skill" : "intelligence"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"intelligence" : {
@@ -71,4 +64,3 @@
 		}
 	}
 }
-

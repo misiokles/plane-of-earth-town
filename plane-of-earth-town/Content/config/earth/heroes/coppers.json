@@ -1,29 +1,24 @@
 {
-	"coppers" :
-	{
+	"coppers" : {
 		"class" : "runner",
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Coppers",
 			"biography" : "His past is a mystery to all.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "+1 Gem per day",
 				"tooltip" : "",
 				"name" : "+1 Gem"
 			}
 		},
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "earth/heroes/coppers/spec-small.png",
 			"specialtyLarge" : "earth/heroes/coppers/spec-large.png",
 			"large" : "earth/heroes/coppers/portrait-large.png",
 			"small" : "earth/heroes/coppers/portrait-small.png"
 		},
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "eleprechaun",
 				"max" : 30,
@@ -40,9 +35,8 @@
 				"min" : 4
 			}
 		],
-		
-		"skills" :
-		[
+
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "logistics"
@@ -52,14 +46,14 @@
 				"skill" : "leadership"
 			}
 		],
-		
-		"specialty": {
-			"bonuses": {
+
+		"specialty" : {
+			"bonuses" : {
 				"gems" : {
-					"type": "GENERATE_RESOURCE",
-					"subtype": "resource.gems",
-					"val": 1
-				}	
+					"type" : "GENERATE_RESOURCE",
+					"subtype" : "resource.gems",
+					"val" : 1
+				}
 			}
 		}
 	}

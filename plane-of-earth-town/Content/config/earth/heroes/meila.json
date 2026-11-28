@@ -1,35 +1,29 @@
 {
-	"meila" :
-	{
+	"meila" : {
 		"class" : "shaper",
 		"female" : true,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Meila",
 			"biography" : "Her past is a mystery to all.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Bonus of Ice Bolt",
 				"tooltip" : "",
 				"name" : "Ice Bolt"
 			}
 		},
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "earth/heroes/meila/spec-small.png",
 			"specialtyLarge" : "earth/heroes/meila/spec-large.png",
 			"large" : "earth/heroes/meila/portrait-large.png",
 			"small" : "earth/heroes/meila/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"iceBolt"
 		],
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "eleprechaun",
 				"max" : 30,
@@ -47,8 +41,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -58,13 +51,13 @@
 				"skill" : "waterMagic"
 			}
 		],
-		
-		"specialty": {
-			"bonuses": {
+
+		"specialty" : {
+			"bonuses" : {
 				"iceBolt" : {
-						"type": "SPECIAL_SPELL_LEV",
-						"subtype": "spell.iceBolt",
-						"val": 5 // make her stronger a bit }:>
+					"type" : "SPECIAL_SPELL_LEV",
+					"subtype" : "spell.iceBolt",
+					"val" : 5 // make her stronger a bit }:>
 				}
 			}
 		}

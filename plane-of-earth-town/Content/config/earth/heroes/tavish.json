@@ -1,29 +1,24 @@
 {
-	"tavish" :
-	{
+	"tavish" : {
 		"class" : "runner",
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Tavish",
 			"biography" : "His past is a mystery to all.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Bonus of Hawks",
 				"tooltip" : "",
 				"name" : "Hawks"
 			}
 		},
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "earth/heroes/tavish/spec-small.png",
 			"specialtyLarge" : "earth/heroes/tavish/spec-large.png",
 			"large" : "earth/heroes/tavish/portrait-large.png",
 			"small" : "earth/heroes/tavish/portrait-small.png"
 		},
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "eleprechaun",
 				"max" : 20,
@@ -41,8 +36,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "logistics"
@@ -52,10 +46,9 @@
 				"skill" : "scouting"
 			}
 		],
-		
+
 		"specialty" : {
 			"creature" : "hawk"
 		}
 	}
 }
-

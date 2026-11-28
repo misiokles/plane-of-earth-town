@@ -1,28 +1,23 @@
 {
-	"liam" :
-	{
+	"liam" : {
 		"class" : "runner",
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Liam",
 			"biography" : "His past is a mystery to all.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Bonus of Vespoid Drones",
 				"tooltip" : "",
 				"name" : "Vespoid Drones"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "earth/heroes/liam/spec-small.png",
 			"specialtyLarge" : "earth/heroes/liam/spec-large.png",
 			"large" : "earth/heroes/liam/portrait-large.png",
 			"small" : "earth/heroes/liam/portrait-small.png"
 		},
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "eleprechaun",
 				"max" : 30,
@@ -35,8 +30,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "pathfinding"
@@ -46,10 +40,9 @@
 				"skill" : "offence"
 			}
 		],
-		
+
 		"specialty" : {
 			"creature" : "ddwa"
 		}
 	}
 }
-

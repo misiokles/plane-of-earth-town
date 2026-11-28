@@ -1,33 +1,27 @@
 {
-	"tana" :
-	{
+	"tana" : {
 		"class" : "shaper",
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Tana",
 			"biography" : "Her past is a mystery to all.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Haste bonus",
 				"tooltip" : "",
 				"name" : "Haste"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "earth/heroes/tana/spec-small.png",
 			"specialtyLarge" : "earth/heroes/tana/spec-large.png",
 			"large" : "earth/heroes/tana/portrait-large.png",
 			"small" : "earth/heroes/tana/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"haste"
 		],
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "eleprechaun",
 				"max" : 30,
@@ -45,8 +39,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -56,15 +49,14 @@
 				"skill" : "airMagic"
 			}
 		],
-		
-		"specialty": {
-			"bonuses": {
-				"haste" :
-					{
-						"type": "SPECIAL_PECULIAR_ENCHANT",
-						"subtype": "spell.haste",
-						"addInfo": 0 //normal, like most of hereos
-					}
+
+		"specialty" : {
+			"bonuses" : {
+				"haste" : {
+					"type" : "SPECIAL_PECULIAR_ENCHANT",
+					"subtype" : "spell.haste",
+					"addInfo" : 0 //normal, like most of hereos
+				}
 			}
 		}
 	}

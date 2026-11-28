@@ -1,34 +1,28 @@
 {
-	"wren" :
-	{
+	"wren" : {
 		"class" : "shaper",
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Wren",
 			"biography" : "Her past is a mystery to all.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "+350 Gold per day",
 				"tooltip" : "",
 				"name" : "+350 Gold"
 			}
 		},
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "earth/heroes/wren/spec-small.png",
 			"specialtyLarge" : "earth/heroes/wren/spec-large.png",
 			"large" : "earth/heroes/wren/portrait-large.png",
 			"small" : "earth/heroes/wren/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"viewEarth"
 		],
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "eleprechaun",
 				"max" : 30,
@@ -46,8 +40,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -57,17 +50,15 @@
 				"skill" : "estates"
 			}
 		],
-		
-		"specialty": {
-			"bonuses": {
-				"gold" :
-					{
-						"type": "GENERATE_RESOURCE",
-						"subtype": "resource.gold",
-						"val": 350
-					}
+
+		"specialty" : {
+			"bonuses" : {
+				"gold" : {
+					"type" : "GENERATE_RESOURCE",
+					"subtype" : "resource.gold",
+					"val" : 350
+				}
 			}
 		}
 	}
 }
-

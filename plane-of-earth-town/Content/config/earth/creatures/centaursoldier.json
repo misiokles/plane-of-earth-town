@@ -1,68 +1,66 @@
 {
-    "centaursoldier":
-	{
-		"name" :
-		{
+	"centaursoldier" : {
+		"name" : {
 			"plural" : "Ancient Cockatrices",
 			"singular" : "Ancient Cockatrice"
 		},
-		"advMapAmount" :
-		{
+		"advMapAmount" : {
 			"max" : 12,
 			"min" : 8
 		},
 		"faction" : "earth",
 		"aiValue" : 1300,
 		"attack" : 12,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 380
 		},
-		"damage" :
-		{
+		"damage" : {
 			"max" : 10,
 			"min" : 8
 		},
 		"defense" : 12,
 		"fightValue" : 1100,
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "earth/battle/creatures/centaursoldier.DEF",
 			"map" : "earth/map/centaursoldiermini.def",
 			"iconSmall" : "earth/iconsSmall/centaursoldiers.bmp",
 			"iconLarge" : "earth/iconsBig/centaursoldierl.bmp",
 			"timeBetweenFidgets" : 1,
-			"animationTime" :
-			{
-				"walk" : 1.00,
-				"idle" : 10.00,
-				"attack" : 1.00
+			"animationTime" : {
+				"walk" : 1.0,
+				"idle" : 10.0,
+				"attack" : 1.0
 			}
-	
 		},
-	    "doubleWide" : true,
-        "growth" : 4,
+		"doubleWide" : true,
+		"growth" : 4,
 		"hitPoints" : 40,
 		"level" : 4,
-		"sound" :
-		{
-			"attack": "GBASATTK.wav",
-			"defend": "GBASDFND.wav",
-			"killed": "GBASKILL.wav",
-			"move": "GBASMOVE.wav",
-			"wince": "GBASWNCE.wav"
- 		},
+		"sound" : {
+			"attack" : "GBASATTK.wav",
+			"defend" : "GBASDFND.wav",
+			"killed" : "GBASKILL.wav",
+			"move" : "GBASMOVE.wav",
+			"wince" : "GBASWNCE.wav"
+		},
 		"speed" : 8,
 		"abilities" : {
-
-			"deathStare" : 
-			{"type": "COMBAT_EVENT_TRIGGER", "subtype": "deathStare", "val": 10, "addInfo": {"situation": "melee"}},
-			"petrify" :
-			{
+			"deathStare" : {
+				"type" : "COMBAT_EVENT_TRIGGER",
+				"subtype" : "deathStare",
+				"val" : 10,
+				"addInfo" : {
+					"situation" : "melee"
+				}
+			},
+			"petrify" : {
 				"type" : "SPELL_AFTER_ATTACK",
 				"subtype" : "spell.stoneGaze",
 				"val" : 30,
-				"addInfo" : [0,2]
+				"addInfo" : [
+					0,
+					2
+				]
 			}
 		}
 	}

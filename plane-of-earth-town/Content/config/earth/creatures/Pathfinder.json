@@ -1,24 +1,20 @@
 {
-	"pathfinder":
-	{
-		"name" :
-		{
+	"pathfinder" : {
+		"name" : {
 			"plural" : "Pathfinders",
 			"singular" : "Pathfinder"
 		},
-		"advMapAmount" :
-		{
-			 "max" : 16,
-			 "min" : 10
+		"advMapAmount" : {
+			"max" : 16,
+			"min" : 10
 		},
 		"faction" : "earth",
 		"level" : 4,
 		"attack" : 9,
 		"defense" : 9,
-		"damage" :
-		{
-			 "min" : 7,
-			 "max" : 9
+		"damage" : {
+			"min" : 7,
+			"max" : 9
 		},
 		"growth" : 5,
 		"hitPoints" : 35,
@@ -26,29 +22,24 @@
 		"shots" : 26,
 		"fightValue" : 519,
 		"aiValue" : 529,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 250
 		},
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "earth/battle/creatures/pathfinder.def",
 			"map" : "earth/map/pathfinder.def",
 			"iconSmall" : "earth/iconsSmall/pathfinder.bmp",
 			"iconLarge" : "earth/iconsBig/pathfinder.bmp",
 			"timeBetweenFidgets" : 1,
-			"animationTime" :
-			{
+			"animationTime" : {
 				"walk" : 1,
 				"attack" : 1,
 				"idle" : 10
 			},
-			"missile" :
-			{
+			"missile" : {
 				"projectile" : "PLCBOWX.DEF",
 				"attackClimaxFrame" : 7,
-				"offset" :
-				{
+				"offset" : {
 					"upperX" : 38,
 					"upperY" : -65,
 					"middleX" : 36,
@@ -56,42 +47,45 @@
 					"lowerX" : 21,
 					"lowerY" : -50
 				},
-				"frameAngles" : [90, 72, 45, 27, 0, -27, -45, -72, -90, 0, 0, 0]
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
 			}
-		},	
-		"sound" :
-		{
-			"attack": "ALIZATTK.wav",
-			"defend": "ALIZDFND.wav",
-			"killed": "ALIZKILL.wav",
-			"move": "ALIZMOVE.wav",
-			"shoot": "ALIZSHOT.wav",
-			"wince": "ALIZWNCE.wav"
-         },
-		"abilities" :
-		{
-			
-		"canShoot" :
-			{
+		},
+		"sound" : {
+			"attack" : "ALIZATTK.wav",
+			"defend" : "ALIZDFND.wav",
+			"killed" : "ALIZKILL.wav",
+			"move" : "ALIZMOVE.wav",
+			"shoot" : "ALIZSHOT.wav",
+			"wince" : "ALIZWNCE.wav"
+		},
+		"abilities" : {
+			"canShoot" : {
 				"type" : "SHOOTER"
 			},
-			"casts" :
-			{
+			"casts" : {
 				"type" : "CASTS",
 				"val" : 5
-			 },
-		"noMeleePenalty" :
-			{
+			},
+			"noMeleePenalty" : {
 				"type" : "NO_MELEE_PENALTY"
-                        },
-		"castSpeed" :
-			{
+			},
+			"castSpeed" : {
 				"type" : "SPELLCASTER",
-				"subtype" : "spell.haste",
+				"subtype" : "spell.haste"
 			}
-		}	
+		}
 	}
 }
-
-
-

@@ -5,12 +5,10 @@
 	"contact" : "vcmi discord",
 	"version" : "0.7",
 	"modType" : "Town",
-	"compatibility" :
-	{
+	"compatibility" : {
 		"min" : "1.6.0"
 	},
-	"changelog" :
-	{
+	"changelog" : {
 		"0.7" : [
 			"VCMI 1.8 JSON migration: Updated bonus value types: INDEPENDENT_MAX -> AT_LEAST.",
 			"Migrated Rebirth, Death Stare to COMBAT_EVENT_TRIGGER definitions.",
@@ -18,21 +16,28 @@
 			"Updated hero-level scaling to named GROWS_WITH_LEVEL parameters."
 		],
 
-		"0.6" : [ "Update to vcmi-1.6 format" ],
-		"0.5" : [ "Update to vcmi-1.5 format" ],
-		"0.4"     : [ "Initial release" ]
-	}, 
-    "factions" : [ "config/earth/town.json" ],
-	"chinese": {
+		"0.6" : [
+			"Update to vcmi-1.6 format"
+		],
+		"0.5" : [
+			"Update to vcmi-1.5 format"
+		],
+		"0.4" : [
+			"Initial release"
+		]
+	},
+	"factions" : [
+		"config/earth/town.json"
+	],
+	"chinese" : {
 		"name" : "土之位面",
 		"description" : "一个实验性的未完成城镇，基于早期测试版地下城。",
 		"translations" : [
 			"translation/earth/chinese.json"
 		]
-	},		
-	
-	"creatures" :
-	[
+	},
+
+	"creatures" : [
 		"config/earth/creatures/leprechaun.json",
 		"config/earth/creatures/leprechaunelder.json",
 		"config/earth/creatures/rockelm.json",
@@ -49,14 +54,12 @@
 		"config/earth/creatures/Pathfinder.json",
 		"config/earth/creatures/bramblewoodtreant.json"
 	],
-	"heroClasses" :
-	[
+	"heroClasses" : [
 		"config/earth/classes/runner.json",
 		"config/earth/classes/shaper.json"
 	],
 
-	"heroes" :
-	[
+	"heroes" : [
 		"config/earth/heroes/muggins.json",
 		"config/earth/heroes/liam.json",
 		"config/earth/heroes/nahana.json",

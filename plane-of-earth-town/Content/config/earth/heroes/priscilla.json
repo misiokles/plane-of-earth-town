@@ -1,34 +1,28 @@
 {
-	"priscilla" :
-	{
+	"priscilla" : {
 		"class" : "shaper",
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Priscilla",
 			"biography" : "Her past is a mystery to all.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Bonus of Sorcery",
 				"tooltip" : "",
 				"name" : "Sorcery"
 			}
 		},
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "earth/heroes/priscilla/spec-small.png",
 			"specialtyLarge" : "earth/heroes/priscilla/spec-large.png",
 			"large" : "earth/heroes/priscilla/portrait-large.png",
 			"small" : "earth/heroes/priscilla/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"magicArrow"
 		],
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "eleprechaun",
 				"max" : 30,
@@ -46,8 +40,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -57,7 +50,7 @@
 				"skill" : "sorcery"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"sorcery" : {
