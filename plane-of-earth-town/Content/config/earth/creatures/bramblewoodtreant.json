@@ -61,11 +61,7 @@
 				"type" : "MIND_IMMUNITY"
 			},
 			"rebirthAlways":
-			{
-				"type" : "REBIRTH",
-				"subtype" : "rebirthRegular",
-				"val" : 50			
-			},
+			{"type": "COMBAT_EVENT_TRIGGER", "subtype": "rebirth", "val": 50, "addInfo": {"guaranteed": false}},
 			"casts":
 			{
 				"type" : "CASTS",

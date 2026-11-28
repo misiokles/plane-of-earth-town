@@ -3,7 +3,7 @@
 	"description" : "An experimental, unfinished town based on an old beta Dungeon townscreen",
 	"author" : "AcidChalk, zeryss",
 	"contact" : "vcmi discord",
-	"version" : "0.6",
+	"version" : "0.7",
 	"modType" : "Town",
 	"compatibility" :
 	{
@@ -11,6 +11,12 @@
 	},
 	"changelog" :
 	{
+		"0.7" : [
+			"VCMI 1.8 JSON migration: Updated bonus value types: INDEPENDENT_MAX -> AT_LEAST.",
+			"Migrated Rebirth, Death Stare to COMBAT_EVENT_TRIGGER definitions.",
+			"Migrated Fearless to FEARFUL with AT_MOST 0.",
+			"Updated hero-level scaling to named GROWS_WITH_LEVEL parameters."
+		],
 
 		"0.6" : [ "Update to vcmi-1.6 format" ],
 		"0.5" : [ "Update to vcmi-1.5 format" ],

@@ -54,10 +54,7 @@
 					"type" : "SIGHT_RADIUS",
 					"val" : 0,
 					"valueType" : "BASE_NUMBER",
-                    "updater" : {
-                        "parameters" : [6],
-                        "type" : "GROWS_WITH_LEVEL"
-                    }
+                    "updater" : {"type": "GROWS_WITH_LEVEL", "valPer20": 6, "stepSize": 1}
 				}	
 			}
 		}

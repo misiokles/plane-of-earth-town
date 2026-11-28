@@ -56,11 +56,7 @@
 		"abilities" : {
 
 			"deathStare" : 
-			{
-				"type" : "DEATH_STARE",
-				"subtype" : "deathStareGorgon",
-				"val" : 10
-			},
+			{"type": "COMBAT_EVENT_TRIGGER", "subtype": "deathStare", "val": 10, "addInfo": {"situation": "melee"}},
 			"petrify" :
 			{
 				"type" : "SPELL_AFTER_ATTACK",
