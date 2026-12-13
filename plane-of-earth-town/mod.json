@@ -9,7 +9,12 @@
 		"min" : "1.8.0"
 	},
 	"changelog" : {
-		"0.8" : ["VCMI 1.8 compatibility and archival configuration cleanup.", "Migrated deprecated combat triggers to Battle Events.", "Updated legacy spell specialties.", "Migrated spell specialty scaling."],
+		"0.8" : [
+			"VCMI 1.8 compatibility and archival configuration cleanup.",
+			"Migrated deprecated combat triggers to Battle Events.",
+			"Updated legacy spell specialties.",
+			"Migrated spell specialty scaling."
+		],
 		"0.7" : [
 			"VCMI 1.8 JSON migration: Updated bonus value types: INDEPENDENT_MAX -> AT_LEAST.",
 			"Migrated Rebirth, Death Stare to COMBAT_EVENT_TRIGGER definitions.",
