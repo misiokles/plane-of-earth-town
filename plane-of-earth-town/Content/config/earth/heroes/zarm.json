@@ -56,7 +56,7 @@
 				"weakness" : {
 					"type" : "SPECIAL_PECULIAR_ENCHANT",
 					"subtype" : "spell.weakness",
-					"addInfo" : 0
+					"addInfo" : []
 				}
 			}
 		}

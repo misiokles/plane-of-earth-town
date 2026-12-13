@@ -6,7 +6,7 @@
 			"name" : "Meila",
 			"biography" : "Her past is a mystery to all.",
 			"specialty" : {
-				"description" : "Bonus of Ice Bolt",
+				"description" : "Ice Bolt damage increases by 5% for each complete multiple of the target creature level in the hero level.",
 				"tooltip" : "",
 				"name" : "Ice Bolt"
 			}
@@ -55,7 +55,7 @@
 		"specialty" : {
 			"bonuses" : {
 				"iceBolt" : {
-					"type" : "SPECIAL_SPELL_LEV",
+					"type" : "SPECIAL_SPELL_SCALING",
 					"subtype" : "spell.iceBolt",
 					"val" : 5 // make her stronger a bit }:>
 				}

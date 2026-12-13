@@ -7,7 +7,7 @@
 		},
 		"name" : "Plane of Earth",
 		"boat" : "boatCastle",
-		"nativeTerrain" : "subterra",
+		"nativeTerrain" : ["subterra"],
 		"puzzleMap" : {
 			"prefix" : "earth/puzzle-map/PUZ",
 			"pieces" : [
@@ -278,7 +278,6 @@
 						"gems" : 4,
 						"gold" : 1000
 					},
-					"id" : 1,
 					"upgrades" : "mageguild1"
 				},
 				"mageGuild3" : {
@@ -293,7 +292,6 @@
 						"gems" : 6,
 						"gold" : 1000
 					},
-					"id" : 2,
 					"upgrades" : "mageGuild2"
 				},
 				"mageGuild4" : {
@@ -308,7 +306,6 @@
 						"gems" : 8,
 						"gold" : 1000
 					},
-					"id" : 3,
 					"upgrades" : "mageGuild3"
 				},
 				"mageGuild5" : {
@@ -323,7 +320,6 @@
 						"gems" : 10,
 						"gold" : 1000
 					},
-					"id" : 4,
 					"upgrades" : "mageGuild4"
 				},
 				"tavern" : {
@@ -332,8 +328,7 @@
 					"cost" : {
 						"wood" : 5,
 						"gold" : 500
-					},
-					"id" : 5
+					}
 				},
 				"dock" : {
 					"name" : "Shipyard",
@@ -351,8 +346,7 @@
 						"wood" : 20,
 						"ore" : 20,
 						"gold" : 5000
-					},
-					"id" : 7
+					}
 				},
 				"citadel" : {
 					"name" : "Citadel",
@@ -361,7 +355,6 @@
 						"ore" : 5,
 						"gold" : 2500
 					},
-					"id" : 8,
 					"upgrades" : "fort"
 				},
 				"castle" : {
@@ -372,13 +365,11 @@
 						"ore" : 10,
 						"gold" : 5000
 					},
-					"id" : 9,
 					"upgrades" : "citadel"
 				},
 				"villageHall" : {
 					"name" : "Village Hall",
 					"description" : "The Village Hall allows you to purchase town structures and earns your kingdom 500 gold per day.",
-					"id" : 10,
 					"mode" : "auto"
 				},
 				"townHall" : {
@@ -387,7 +378,6 @@
 					"cost" : {
 						"gold" : 2500
 					},
-					"id" : 11,
 					"requires" : [
 						"tavern"
 					],
@@ -411,7 +401,6 @@
 							"blacksmith"
 						]
 					],
-					"id" : 12,
 					"upgrades" : "townHall"
 				},
 				"capitol" : {
@@ -420,7 +409,6 @@
 					"cost" : {
 						"gold" : 10000
 					},
-					"id" : 13,
 					"requires" : [
 						"castle"
 					],
@@ -436,8 +424,7 @@
 					"cost" : {
 						"wood" : 5,
 						"gold" : 500
-					},
-					"id" : 14
+					}
 				},
 				"resourceSilo" : {
 					"description" : "The Resourse Silo provides you with an additional +1 gem each day.",
@@ -451,8 +438,7 @@
 					},
 					"requires" : [
 						"marketplace"
-					],
-					"id" : 15
+					]
 				},
 				"blacksmith" : {
 					"description" : "The Blacksmith provides your armies with Ballista.",
@@ -461,8 +447,7 @@
 					"cost" : {
 						"wood" : 5,
 						"gold" : 1000
-					},
-					"id" : 16
+					}
 				},
 				"hordeHalflings" : {
 					"description" : "The Spawning Pools increases weekly production of by 10 per week.",
@@ -530,7 +515,6 @@
 					"produce" : {
 						"gold" : 5000
 					},
-					"id" : 26,
 					"mode" : "grail"
 				},
 				"dwelling1" : {

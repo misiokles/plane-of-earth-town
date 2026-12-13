@@ -55,7 +55,7 @@
 				"haste" : {
 					"type" : "SPECIAL_PECULIAR_ENCHANT",
 					"subtype" : "spell.haste",
-					"addInfo" : 0 //normal, like most of hereos
+					"addInfo" : [] //normal, like most of hereos
 				}
 			}
 		}
